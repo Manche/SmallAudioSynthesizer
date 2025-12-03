@@ -1,0 +1,2 @@
+# SmallAudioSynthesizer
+実証実験も兼ねた試験的な音声再生アプリケーション
